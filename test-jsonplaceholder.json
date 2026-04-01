@@ -1,0 +1,16 @@
+{
+  "testName": "JSONPlaceholder性能压测",
+  "httpRequest": {
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "method": "GET",
+    "headers": {},
+    "connectTimeout": 5000,
+    "responseTimeout": 10000
+  },
+  "concurrency": {
+    "threadCount": 3,
+    "rampUpSeconds": 2,
+    "loopCount": 5,
+    "instantStart": false
+  }
+}

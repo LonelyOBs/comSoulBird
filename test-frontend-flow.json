@@ -1,0 +1,16 @@
+{
+  "testName": "前端完整流程测试",
+  "httpRequest": {
+    "url": "http://localhost:8081/api/hello",
+    "method": "GET",
+    "headers": {},
+    "connectTimeout": 5000,
+    "responseTimeout": 10000
+  },
+  "concurrency": {
+    "threadCount": 20,
+    "rampUpSeconds": 3,
+    "loopCount": 5,
+    "instantStart": false
+  }
+}

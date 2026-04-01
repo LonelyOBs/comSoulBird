@@ -1,0 +1,16 @@
+{
+  "testName": "JSONPlaceholder API测试",
+  "httpRequest": {
+    "url": "https://jsonplaceholder.typicode.com/todos/1",
+    "method": "GET",
+    "headers": {},
+    "connectTimeout": 5000,
+    "responseTimeout": 10000
+  },
+  "concurrency": {
+    "threadCount": 5,
+    "rampUpSeconds": 2,
+    "loopCount": 5,
+    "instantStart": false
+  }
+}
